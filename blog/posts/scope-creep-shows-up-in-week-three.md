@@ -1,10 +1,10 @@
 ---
-title: "Scope Creep Doesn't Show Up at Kickoff — It Shows Up in Week Three"
-date: "2026-11-19T10:11:15.449Z"
-slug: "scope-creep-shows-up-in-week-three"
-excerpt: "A first AI project's scope rarely fails at the start — it fails from a string of small, reasonable-sounding additions after work has already begun."
-status: pending
-publishAt: "2026-11-20T10:11:15.449Z"
+title: Scope Creep Doesn't Show Up at Kickoff — It Shows Up in Week Three
+date: '2026-11-19T10:11:15.449Z'
+slug: scope-creep-shows-up-in-week-three
+excerpt: >-
+  A first AI project's scope rarely fails at the start — it fails from a string
+  of small, reasonable-sounding additions after work has already begun.
 ---
 
 Most advice about scoping a first AI project focuses on the decision you make before anything starts — pick one problem, one team, one measurable outcome, and resist the urge to go bigger. That advice is sound, and plenty of first projects follow it well. What gets a lot less attention is what happens after the scope is set and the project is already moving: the steady drip of reasonable-sounding requests to add "just one more thing," which can quietly turn a tightly scoped project back into a sprawling one without anyone ever deciding that's what should happen.

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scope Creep Doesn't Show Up at Kickoff — It Shows Up in Week Three | Kaidon Labs Blog</title>
+  <meta name="description" content="A first AI project's scope rarely fails at the start — it fails from a string of small, reasonable-sounding additions after work has already begun." />
+  <link rel="canonical" href="https://kaidonlabs.tech/blog/scope-creep-shows-up-in-week-three/" />
+
+  <meta property="og:title" content="Scope Creep Doesn't Show Up at Kickoff — It Shows Up in Week Three | Kaidon Labs Blog" />
+  <meta property="og:description" content="A first AI project's scope rarely fails at the start — it fails from a string of small, reasonable-sounding additions after work has already begun." />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Kaidon Labs" />
+  <meta property="og:url" content="https://kaidonlabs.tech/blog/scope-creep-shows-up-in-week-three/" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Scope Creep Doesn't Show Up at Kickoff — It Shows Up in Week Three | Kaidon Labs Blog" />
+  <meta name="twitter:description" content="A first AI project's scope rarely fails at the start — it fails from a string of small, reasonable-sounding additions after work has already begun." />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Scope Creep Doesn't Show Up at Kickoff — It Shows Up in Week Three",
+  "description": "A first AI project's scope rarely fails at the start — it fails from a string of small, reasonable-sounding additions after work has already begun.",
+  "datePublished": "2026-11-19T10:11:15.449Z",
+  "dateModified": "2026-11-19T10:11:15.449Z",
+  "url": "https://kaidonlabs.tech/blog/scope-creep-shows-up-in-week-three/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://kaidonlabs.tech/blog/scope-creep-shows-up-in-week-three/"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Kaidon Labs",
+    "url": "https://kaidonlabs.tech"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Kaidon Labs",
+    "url": "https://kaidonlabs.tech"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Kaidon Labs",
+      "item": "https://kaidonlabs.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://kaidonlabs.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Scope Creep Doesn't Show Up at Kickoff — It Shows Up in Week Three",
+      "item": "https://kaidonlabs.tech/blog/scope-creep-shows-up-in-week-three/"
+    }
+  ]
+}
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314335c'/%3E%3Ccircle cx='20' cy='22' r='6' fill='%2316b8a6'/%3E%3Ccircle cx='44' cy='20' r='5' fill='%23ffffff'/%3E%3Ccircle cx='46' cy='44' r='6' fill='%2316b8a6'/%3E%3Ccircle cx='20' cy='42' r='4' fill='%23ffffff'/%3E%3Cline x1='20' y1='22' x2='44' y2='20' stroke='%23ffffff' stroke-width='2'/%3E%3Cline x1='20' y1='22' x2='20' y2='42' stroke='%23ffffff' stroke-width='2'/%3E%3Cline x1='20' y1='42' x2='46' y2='44' stroke='%2316b8a6' stroke-width='2'/%3E%3Cline x1='44' y1='20' x2='46' y2='44' stroke='%23ffffff' stroke-width='2'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
+
+  <link rel="stylesheet" href="../../css/styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Primary">
+      <div class="container">
+        <a href="../../index.html#top" class="brand" aria-label="Kaidon Labs home">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect width="64" height="64" rx="14" fill="#14335c"/>
+    <circle cx="20" cy="22" r="6" fill="#16b8a6"/>
+    <circle cx="44" cy="20" r="5" fill="#ffffff"/>
+    <circle cx="46" cy="44" r="6" fill="#16b8a6"/>
+    <circle cx="20" cy="42" r="4" fill="#ffffff"/>
+    <line x1="20" y1="22" x2="44" y2="20" stroke="#ffffff" stroke-width="2"/>
+    <line x1="20" y1="22" x2="20" y2="42" stroke="#ffffff" stroke-width="2"/>
+    <line x1="20" y1="42" x2="46" y2="44" stroke="#16b8a6" stroke-width="2"/>
+    <line x1="44" y1="20" x2="46" y2="44" stroke="#ffffff" stroke-width="2"/>
+  </svg>
+          Kaidon Labs
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="../../index.html#ai-audit">Free AI Audit</a></li>
+          <li><a href="../../index.html#site-demo">Site Demo</a></li>
+          <li><a href="../../index.html#services">Services</a></li>
+          <li><a href="../../index.html#expertise">What We Do</a></li>
+          <li><a href="../../blog/">Blog</a></li>
+          <li><a href="../../index.html#contact">Contact</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-primary btn-sm" href="https://calendly.com/brian-kaidonlabs/30min" target="_blank" rel="noopener">Book a Meeting</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <article class="post-article">
+      <a class="back-link" href="../">&larr; Back to Blog</a>
+      <p class="post-meta">November 19, 2026</p>
+      <h1>Scope Creep Doesn't Show Up at Kickoff — It Shows Up in Week Three</h1>
+      <div class="post-body">
+<p>Most advice about scoping a first AI project focuses on the decision you make before anything starts — pick one problem, one team, one measurable outcome, and resist the urge to go bigger. That advice is sound, and plenty of first projects follow it well. What gets a lot less attention is what happens after the scope is set and the project is already moving: the steady drip of reasonable-sounding requests to add &quot;just one more thing,&quot; which can quietly turn a tightly scoped project back into a sprawling one without anyone ever deciding that&#39;s what should happen.</p>
+<h2>The request never arrives looking like a problem</h2>
+<p>Nobody proposes blowing up the scope outright. What actually happens is smaller and more innocuous. The team sees an early version of the tool working, and almost immediately someone notices an adjacent opportunity: &quot;while we&#39;re in there, can it also pull from the other system?&quot; or &quot;since it&#39;s already looking at this data, could it flag these other cases too?&quot; Each request, taken on its own, sounds like a small, sensible improvement. None of them feel like scope creep from the inside — they feel like obvious value sitting right next to the work already underway.</p>
+<p>That&#39;s exactly what makes them hard to turn down. Rejecting a request that sounds unreasonable is easy. Rejecting one that sounds like free upside takes a different kind of discipline.</p>
+<h2>The arithmetic nobody does</h2>
+<p>The trouble is that these additions get evaluated one at a time, never against their cumulative effect. Any single addition might cost a few days and seem clearly worth it in isolation. But a first project that absorbs five &quot;small&quot; additions after kickoff isn&#39;t five days later — it&#39;s often weeks later, with a system that now has five more places to test, five more edge cases to handle, and five more stakeholders whose expectations need to be met before anyone calls it done. The individual decisions were each defensible. The sum of them quietly erased the benefit of scoping narrowly in the first place.</p>
+<h2>Someone has to actually own the line</h2>
+<p>A surprising number of first projects never assign anyone the job of protecting scope once work begins. There&#39;s a kickoff conversation where the boundaries get set, and then everyone assumes those boundaries will hold on their own. They don&#39;t — not because people are acting in bad faith, but because in the absence of a named owner, every incoming request gets evaluated by whoever happens to receive it, usually without the full picture of what&#39;s already been added. Someone on the project — often whoever is accountable for the delivery date — needs to be the person every new request routes through, with explicit authority to say &quot;not in this version.&quot;</p>
+<h2>A quick test before saying yes</h2>
+<p>Before agreeing to fold a new request into the current project, it&#39;s worth asking one question: does this fit inside the success definition we already wrote down, or does answering it require a new one? If the original goal was &quot;cut the time to answer routine billing questions,&quot; a request to also flag billing fraud patterns is a different success metric, a different kind of risk, and arguably a different project — even if it touches the same data and the same team. When a request needs its own definition of done, that&#39;s usually the clearest sign it belongs later, not now.</p>
+<h2>Saying no without sounding like you&#39;re blocking progress</h2>
+<p>The easiest way to hold the line without friction is to stop treating it as a rejection. &quot;That&#39;s a strong idea — let&#39;s put it at the top of the list for the next phase&quot; lands very differently than &quot;no, we&#39;re not doing that.&quot; Keeping a visible, specific backlog of deferred ideas does two things: it reassures the person asking that their input wasn&#39;t dismissed, and it gives the next project a running head start instead of a blank page.</p>
+<h2>Why it&#39;s worth the occasional awkward conversation</h2>
+<p>A first AI project earns its value by actually finishing, working reliably, and giving the organization a clean result to point to. That outcome is what creates the trust and the appetite for a second, third, and fourth project. A scope that quietly doubled in week three rarely produces that clean result — it produces something later, shakier, and harder to explain in one sentence. Protecting the boundary you set isn&#39;t inflexibility; it&#39;s the thing that makes the boundary worth setting in the first place.</p>
+<p>If you&#39;re in the middle of a first AI project and starting to feel the scope drift, it&#39;s worth a quick outside look before it drifts further. <a href="https://calendly.com/brian-kaidonlabs/30min">Book a short call</a> or <a href="/#contact">reach out through our contact page</a> — happy to help you think through what belongs now and what belongs next.</p>
+
+      </div>
+
+      <div class="post-cta">
+        <h3>Curious how this applies to your business?</h3>
+        <p>Book a free 30-minute call with Kaidon Labs and we'll talk through what makes sense for your team.</p>
+        <a class="btn btn-primary" href="https://calendly.com/brian-kaidonlabs/30min" target="_blank" rel="noopener">Book a Meeting</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect width="64" height="64" rx="14" fill="#16b8a6"/>
+    <circle cx="20" cy="22" r="6" fill="#0f172a"/>
+    <circle cx="44" cy="20" r="5" fill="#ffffff"/>
+    <circle cx="46" cy="44" r="6" fill="#0f172a"/>
+    <circle cx="20" cy="42" r="4" fill="#ffffff"/>
+    <line x1="20" y1="22" x2="44" y2="20" stroke="#ffffff" stroke-width="2"/>
+    <line x1="20" y1="22" x2="20" y2="42" stroke="#ffffff" stroke-width="2"/>
+    <line x1="20" y1="42" x2="46" y2="44" stroke="#0f172a" stroke-width="2"/>
+    <line x1="44" y1="20" x2="46" y2="44" stroke="#ffffff" stroke-width="2"/>
+  </svg>
+            Kaidon Labs
+          </div>
+          <p>Practical AI, built around how your business actually works.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navigate</h5>
+          <ul>
+            <li><a href="../../index.html#ai-audit">Free AI Audit</a></li>
+            <li><a href="../../index.html#site-demo">Site Demo</a></li>
+            <li><a href="../../index.html#services">Services</a></li>
+            <li><a href="../../index.html#expertise">What We Do</a></li>
+            <li><a href="../../blog/">Blog</a></li>
+            <li><a href="../../index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="mailto:brian@kaidonlabs.tech">brian@kaidonlabs.tech</a></li>
+            <li><a href="https://calendly.com/brian-kaidonlabs/30min" target="_blank" rel="noopener">Book a Meeting</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Follow</h5>
+          <!-- Social links are placeholders (href="#") — replace with real profile URLs before launch -->
+          <div class="footer-social">
+            <a href="#" aria-label="Kaidon Labs on LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21h-4V9Z"/></svg>
+            </a>
+            <a href="#" aria-label="Kaidon Labs on X (Twitter)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-6.7L4.4 22H1.3l8.1-9.3L1 2h7l4.9 6.1L18.9 2Zm-1.2 18h1.9L7.4 4H5.3L17.7 20Z"/></svg>
+            </a>
+            <a href="#" aria-label="Kaidon Labs on GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Kaidon Labs. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/script.js"></script>
+</body>
+</html>
