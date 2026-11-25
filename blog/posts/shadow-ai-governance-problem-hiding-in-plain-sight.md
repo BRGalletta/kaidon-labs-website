@@ -1,10 +1,10 @@
 ---
-title: "Shadow AI: The Governance Problem Hiding in Plain Sight"
-date: "2026-11-22T10:11:01.246Z"
-slug: "shadow-ai-governance-problem-hiding-in-plain-sight"
-excerpt: "The AI tools you deliberately rolled out aren't the biggest governance risk — it's the ones your team already adopted on their own."
-status: pending
-publishAt: "2026-11-23T10:11:01.246Z"
+title: 'Shadow AI: The Governance Problem Hiding in Plain Sight'
+date: '2026-11-22T10:11:01.246Z'
+slug: shadow-ai-governance-problem-hiding-in-plain-sight
+excerpt: >-
+  The AI tools you deliberately rolled out aren't the biggest governance risk —
+  it's the ones your team already adopted on their own.
 ---
 
 Most conversations about AI governance start from a flawed assumption: that you're governing a system you chose. You picked the chatbot vendor, scoped the internal tool, decided what data it could touch. But for a lot of small and mid-size businesses, the bigger governance gap isn't in the AI tools leadership rolled out on purpose — it's in the ones a handful of employees started using on their own, with no announcement, no review, and no one else even aware they're in the mix.
