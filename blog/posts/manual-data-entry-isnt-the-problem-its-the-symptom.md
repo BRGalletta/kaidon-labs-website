@@ -1,10 +1,11 @@
 ---
-title: "Manual Data Entry Isn't the Problem — It's the Symptom"
-date: "2026-11-25T10:12:14.512Z"
-slug: "manual-data-entry-isnt-the-problem-its-the-symptom"
-excerpt: "Before you point AI at your data entry backlog, figure out whether you have a plumbing problem or an extraction problem — they call for very different fixes."
-status: pending
-publishAt: "2026-11-26T10:12:14.512Z"
+title: Manual Data Entry Isn't the Problem — It's the Symptom
+date: '2026-11-25T10:12:14.512Z'
+slug: manual-data-entry-isnt-the-problem-its-the-symptom
+excerpt: >-
+  Before you point AI at your data entry backlog, figure out whether you have a
+  plumbing problem or an extraction problem — they call for very different
+  fixes.
 ---
 
 Most businesses that complain about manual data entry reach for the same fix: point an AI tool at the problem and let it read, extract, and type things in faster than a person can. That instinct often works — but it tends to stop the thinking one step too early. Manual data entry is rarely the actual problem. It's a symptom of something upstream: a process that was never designed to move information cleanly between systems in the first place. Automate only the typing, and you can end up with a very fast, very expensive way of perpetuating a broken workflow.
