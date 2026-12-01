@@ -1,10 +1,10 @@
 ---
-title: "The AI Vendor Conversation Most Businesses Never Have After Signing"
-date: "2026-11-28T10:11:18.706Z"
-slug: "the-ai-vendor-conversation-most-businesses-never-have-after-signing"
-excerpt: "What to ask your AI vendor isn't just a pre-purchase question — it's one worth revisiting at every renewal."
-status: pending
-publishAt: "2026-11-29T10:11:18.706Z"
+title: The AI Vendor Conversation Most Businesses Never Have After Signing
+date: '2026-11-28T10:11:18.706Z'
+slug: the-ai-vendor-conversation-most-businesses-never-have-after-signing
+excerpt: >-
+  What to ask your AI vendor isn't just a pre-purchase question — it's one worth
+  revisiting at every renewal.
 ---
 
 Most advice about buying "AI-powered" software focuses on the sales call: what to ask, what red flags to watch for, how to read between the lines of a demo. That's useful, but it covers maybe the first month of a relationship that can run for years. The more consequential conversation — the one almost nobody schedules — happens after you've signed, after the tool is embedded in your workflow, and after the vendor has quietly changed three or four things you never agreed to in writing.
