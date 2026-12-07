@@ -1,10 +1,10 @@
 ---
-title: "The Build vs. Buy Decision You're Not Ready to Make Yet"
-date: "2026-12-04T10:10:20.135Z"
-slug: "build-vs-buy-decision-youre-not-ready-to-make-yet"
-excerpt: "Most build-vs-buy advice assumes you already understand your problem well enough to decide — usually you don't yet."
-status: pending
-publishAt: "2026-12-05T10:10:20.135Z"
+title: The Build vs. Buy Decision You're Not Ready to Make Yet
+date: '2026-12-04T10:10:20.135Z'
+slug: build-vs-buy-decision-youre-not-ready-to-make-yet
+excerpt: >-
+  Most build-vs-buy advice assumes you already understand your problem well
+  enough to decide — usually you don't yet.
 ---
 
 Most build-vs-buy advice starts from the same assumption: you already understand your problem well enough to weigh the two options against each other. You know the volume, the edge cases, what "good" looks like, and how often the process breaks in ways a human has to catch. In our experience, that assumption is usually wrong — not because teams are careless, but because the decision tends to get made before anyone has actually watched the problem in motion.
