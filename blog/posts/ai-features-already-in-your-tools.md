@@ -1,10 +1,10 @@
 ---
-title: "Your Software Already Has AI Built In: A Non-Technical Founder's Guide"
-date: "2026-12-07T10:10:27.909Z"
-slug: "ai-features-already-in-your-tools"
-excerpt: "Before you flip on the next AI toggle in a tool you already pay for, here are the four questions worth asking first."
-status: pending
-publishAt: "2026-12-08T10:10:27.909Z"
+title: 'Your Software Already Has AI Built In: A Non-Technical Founder''s Guide'
+date: '2026-12-07T10:10:27.909Z'
+slug: ai-features-already-in-your-tools
+excerpt: >-
+  Before you flip on the next AI toggle in a tool you already pay for, here are
+  the four questions worth asking first.
 ---
 
 You don't need to approve an "AI project" to end up running on AI. Open your CRM, your email platform, your help desk tool, or your docs software right now, and there's a good chance you'll find a toggle, a sidebar button, or a new menu item with a little sparkle icon next to it. Somewhere in the last year or two, most of the software you already pay for quietly shipped an LLM feature and asked you to turn it on.
