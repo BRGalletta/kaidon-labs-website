@@ -1,10 +1,10 @@
 ---
-title: "The Data Readiness Question Nobody Asks: Who's Allowed to See This?"
-date: "2026-12-10T10:10:16.088Z"
-slug: "data-readiness-who-can-see-this"
-excerpt: "Data readiness isn't just about clean data — it's about whether your AI tool respects who was already allowed to see what."
-status: pending
-publishAt: "2026-12-11T10:10:16.088Z"
+title: 'The Data Readiness Question Nobody Asks: Who''s Allowed to See This?'
+date: '2026-12-10T10:10:16.088Z'
+slug: data-readiness-who-can-see-this
+excerpt: >-
+  Data readiness isn't just about clean data — it's about whether your AI tool
+  respects who was already allowed to see what.
 ---
 
 Most conversations about "data readiness" focus on quality and location: is the data clean, is it structured, where does it actually live. Those questions matter. But there's a different readiness question that gets skipped far more often, usually because it's less comfortable to ask out loud: who is actually allowed to see this data, and does your AI tool respect that?
