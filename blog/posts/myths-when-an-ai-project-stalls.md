@@ -1,10 +1,10 @@
 ---
-title: "The Myths Companies Tell Themselves When an AI Project Stalls"
-date: "2026-12-13T10:10:56.054Z"
-slug: "myths-when-an-ai-project-stalls"
-excerpt: "Stalled AI projects rarely get a real post-mortem — here's what the comforting explanations usually miss."
-status: pending
-publishAt: "2026-12-14T10:10:56.054Z"
+title: The Myths Companies Tell Themselves When an AI Project Stalls
+date: '2026-12-13T10:10:56.054Z'
+slug: myths-when-an-ai-project-stalls
+excerpt: >-
+  Stalled AI projects rarely get a real post-mortem — here's what the comforting
+  explanations usually miss.
 ---
 
 Not every AI project ends with a launch. Some quietly stall — the pilot that never graduated to production, the chatbot that got turned off after a rough first month, the internal tool everyone agreed was "on hold" eighteen months ago and never mentioned again. These projects don't usually get a retrospective. They just fade, and in the absence of a clear explanation, a few comforting myths tend to fill the gap.
