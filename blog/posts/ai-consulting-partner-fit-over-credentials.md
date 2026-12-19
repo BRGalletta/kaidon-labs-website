@@ -1,10 +1,10 @@
 ---
-title: "Why the \"Best\" AI Consulting Partner Might Be the Wrong One for You"
-date: "2026-12-16T10:10:41.453Z"
-slug: "ai-consulting-partner-fit-over-credentials"
-excerpt: "Credentials tell you a consultant is good. Fit tells you whether they're good for your business specifically."
-status: pending
-publishAt: "2026-12-17T10:10:41.453Z"
+title: Why the "Best" AI Consulting Partner Might Be the Wrong One for You
+date: '2026-12-16T10:10:41.453Z'
+slug: ai-consulting-partner-fit-over-credentials
+excerpt: >-
+  Credentials tell you a consultant is good. Fit tells you whether they're good
+  for your business specifically.
 ---
 
 Most advice on picking an AI consulting partner focuses on credentials: portfolio, technical depth, client references, pricing structure. All of that is worth checking. But a partner can clear every one of those bars and still be the wrong choice for your business — not because they're bad at the work, but because they're built for a different kind of client than you. Fit matters as much as competence, and it's the piece most evaluation checklists skip entirely.
