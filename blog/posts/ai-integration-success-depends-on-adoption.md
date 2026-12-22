@@ -1,10 +1,10 @@
 ---
-title: "Why AI Integrations Succeed or Fail Based on How People Actually Use Them"
-date: "2026-12-19T10:11:23.090Z"
-slug: "ai-integration-success-depends-on-adoption"
-excerpt: "The technical side of an AI integration can be flawless and it will still fail if the people it's for never truly adopt it."
-status: pending
-publishAt: "2026-12-20T10:11:23.090Z"
+title: Why AI Integrations Succeed or Fail Based on How People Actually Use Them
+date: '2026-12-19T10:11:23.090Z'
+slug: ai-integration-success-depends-on-adoption
+excerpt: >-
+  The technical side of an AI integration can be flawless and it will still fail
+  if the people it's for never truly adopt it.
 ---
 
 When people talk about why an AI integration succeeded or failed, the conversation almost always drifts toward the technical side: Was the data clean? Was the scope right? Did the vendor deliver what they promised? Those questions matter. But they miss something that, in practice, decides the outcome just as often: whether the people who were supposed to use the thing actually use it.
