@@ -1,10 +1,11 @@
 ---
-title: "The Real Cost of Custom AI Depends on Who's Holding the Risk"
-date: "2026-12-22T10:10:31.689Z"
-slug: "real-cost-of-custom-ai-depends-on-risk"
-excerpt: "Two proposals with the same price tag can carry very different real costs — the difference usually comes down to who absorbs the risk when things don't go as planned."
-status: pending
-publishAt: "2026-12-23T10:10:31.689Z"
+title: The Real Cost of Custom AI Depends on Who's Holding the Risk
+date: '2026-12-22T10:10:31.689Z'
+slug: real-cost-of-custom-ai-depends-on-risk
+excerpt: >-
+  Two proposals with the same price tag can carry very different real costs —
+  the difference usually comes down to who absorbs the risk when things don't go
+  as planned.
 ---
 
 Ask two vendors for a quote on the same custom AI project and you might get numbers that are close enough to look interchangeable. But a matching price tag doesn't mean a matching real cost. The number on the proposal tells you what you'll pay up front. It tells you almost nothing about who absorbs the cost when something doesn't go according to plan — and in an AI project, something rarely goes exactly according to plan. That's the piece worth understanding before you sign anything, not after.
